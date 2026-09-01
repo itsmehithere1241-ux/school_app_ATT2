@@ -3,6 +3,7 @@ import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 /**
  * Server-only Supabase client using the service role key.
  * Do not import this file in Client Components — the key bypasses RLS.
+ * Track only first_run_success and guest_files_after_signup here; no third-party analytics.
  */
 export function createAdminClient(): SupabaseClient {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
