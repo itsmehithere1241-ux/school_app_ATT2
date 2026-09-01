@@ -26,6 +26,7 @@ import {
 import { ChevronDownIcon, MagnifyingGlassIcon } from "@heroicons/react/20/solid";
 import type { ProfileSummary } from "@/lib/profile-types";
 
+/** Production nav ships only these surfaces; Activities/Experiments/HN/Notifications stay behind a dev flag. */
 const navigation = [
   { name: "Dashboard", href: "/", icon: HomeIcon },
   { name: "Students", href: "/students", icon: UsersIcon },
