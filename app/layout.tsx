@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ConditionalShell } from "@/components/conditional-shell";
 import "./globals.css";
 
+/** Public projects are readable at `/p/:id`; private projects should 404 for anonymous visitors. */
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
