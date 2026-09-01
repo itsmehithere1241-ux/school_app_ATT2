@@ -3,6 +3,8 @@ import clsx from 'clsx'
 import type React from 'react'
 import { Text } from './text'
 
+/** Duplicate, rename, and delete share this confirm layer; delete copy must name the project. */
+
 const sizes = {
   xs: 'sm:max-w-xs',
   sm: 'sm:max-w-sm',
